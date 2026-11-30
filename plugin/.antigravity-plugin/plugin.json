@@ -1,0 +1,28 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "ponzu",
+  "displayName": "Ponzu",
+  "version": "2.120.0",
+  "description": "Ponzu's canvases for your own agent: join a canvas, draw on it yourself, and steer with comments. Sign in with your Ponzu account.",
+  "logo": "assets/icon.png",
+  "suggestedPrompts": [
+    "Start a Ponzu canvas for a new onboarding flow and give me three takes",
+    "Bring this screen into a Ponzu canvas so we can redesign it",
+    "Watch my comments on the Ponzu canvas"
+  ],
+  "author": {
+    "name": "Northbrook",
+    "url": "https://ponzu.design"
+  },
+  "homepage": "https://ponzu.design",
+  "repository": "https://github.com/north-brook/ponzu-plugin",
+  "license": "MIT",
+  "keywords": [
+    "design",
+    "canvas",
+    "html",
+    "css",
+    "mockups",
+    "prototyping"
+  ]
+}

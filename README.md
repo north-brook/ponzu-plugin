@@ -1,4 +1,4 @@
-# Ponzu for Claude Code and Codex
+# Ponzu for Claude Code, Codex and Antigravity
 
 [Ponzu](https://ponzu.design) keeps canvases in the cloud, each beside a repository. This plugin lets your own agent use them: join a canvas and draw on it while people comment, then build what was settled in your own checkout and link the pull request, so the canvas settles once it merges.
 
@@ -14,6 +14,10 @@ claude mcp login plugin:ponzu:ponzu
 codex plugin marketplace add north-brook/ponzu-plugin
 codex plugin add ponzu@ponzu
 codex mcp login ponzu
+
+# Antigravity
+agy plugin install https://github.com/north-brook/ponzu-plugin/tree/main/plugin
+# then sign in from /plugin: expand ponzu under Installed and choose Sign in
 ```
 
 Signing in opens Ponzu, which asks you to allow the agent.

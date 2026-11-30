@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "ponzu": {
+      "serverUrl": "https://api.ponzu.design/v1/mcp"
+    }
+  }
+}
