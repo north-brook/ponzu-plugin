@@ -36,7 +36,7 @@ When something can't be built as drawn, leave a `create_comment` on that frame s
    - Give it a `ponzu/wake` script for what needs you: a failing check, a review asking for changes, the merge. Its sentence reaches you alone, as anything else does on a canvas you've joined: your watch link wakes you, and `wait_for_activity` reads it.
    - Merge is a press: put a button beside it with `data-prompt="Merge pull request #<number> once its checks pass"`. When your person presses it, it reaches you as their message; check it's still right (checks green, nothing open), merge with your own `gh`, and send the frame's data again so it shows the merge. Approve, rerun and close work the same way.
 
-Tell the user the pull request's link.
+Link the pull request's frame on the canvas in your reply so the user can jump straight to it.
 
 Nothing settles the canvas by itself, a merge included. Once the work has landed and nothing is left open, say a closing sentence in the thread and `place_canvas` it `settled`; never while a question, an open or failing pull request or an unanswered comment remains.
 
