@@ -26,7 +26,7 @@ Restate it in a few lines: audience, tone, must-haves, what's out of scope. Ask 
 ## 3. Build the first round
 
 1. `get_guide` for `basics`, `design-direction` and `layout`, once, and the guide for the kind of thing it is: `product-ui` for an app's screens, `landing-page` for a page that persuades, `brand-identity` for a brand, `deck` for slides, `diagram` for a diagram, `email` for an email (and `code` when the work sits inside an existing app).
-2. `write_note` the brief. Settle a direction before building, as `design-direction` has it: palette, two type families, a type scale, spacing and radius, as tokens with `set_tokens`.
+2. `write_note` the brief, your scratchpad for the agents after you (people never see notes, so the direction they should read goes on a frame). Settle a direction before building, as `design-direction` has it: palette, two type families, a type scale, spacing and radius, as tokens with `set_tokens`.
 3. Build the key screen first, in small pieces: `create_frame`, then each section with `write_html` (HTML in the call; split long HTML across calls). `screenshot` every two or three writes and fix lint.
 4. Offer two or three variations side by side (the `ponzu-explore-variations` skill), with a "Note: …" frame beside them explaining each.
 5. Give the user the canvas link and ask them to pick. To iterate on their comments, use the `ponzu-watch` skill; otherwise `leave_canvas` when you stop.

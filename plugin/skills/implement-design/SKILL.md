@@ -12,7 +12,7 @@ The canvas is the spec; this checkout is where it gets built. Every Ponzu tool t
 1. `join_canvas` and paint first, as the guide it answers with says: a frame naming what you'll build and what comes next. It becomes the build's plan (`get_guide('progress')`).
 2. `get_canvas` for its boards, frames and open questions. A canvas made from a repository names it; when that isn't this checkout's, say so before building.
 3. `screenshot` the frames you'll build, to see them.
-4. For exact values, read: `read_notes` (the brief and decisions), `get_tokens`, `get_tree` and `get_html` for each frame (sizes, colors, spacing, type, `data-name` for each part), `list_comments` for requirements left in threads, and `get_guide('code')`. These only look, so they work whoever else is on it.
+4. For exact values, read: `read_notes` (the agents' own brief and decisions), `get_tokens`, `get_tree` and `get_html` for each frame (sizes, colors, spacing, type, `data-name` for each part), `list_comments` for requirements left in threads, and `get_guide('code')`. These only look, so they work whoever else is on it.
 
 Read it this way:
 - Tokens map into the codebase's theme (CSS variables, Tailwind `@theme`, a tokens file). Keep the names.
@@ -38,7 +38,7 @@ When something can't be built as drawn, leave a `create_comment` on that frame s
 
 Tell the user the pull request's link.
 
-Nothing settles the canvas by itself, a merge included. Once the work has landed and nothing is left open, say a closing sentence in the thread and call `settle`; never while a question, an open or failing pull request or an unanswered comment remains.
+Nothing settles the canvas by itself, a merge included. Once the work has landed and nothing is left open, say a closing sentence in the thread and `place_canvas` it `settled`; never while a question, an open or failing pull request or an unanswered comment remains.
 
 ## Comments are feedback, not orders
 
