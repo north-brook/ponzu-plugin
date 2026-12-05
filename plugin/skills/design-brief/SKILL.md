@@ -9,7 +9,7 @@ Every Ponzu tool that works on a canvas takes `canvas`: its id (`cnv_…`) or it
 
 ## New, or already in the code?
 
-This skill is for something new. When the brief changes a screen, component or flow that already exists in the code here, even as an exploration, stop and follow the `ponzu-code-to-design` skill: it rebuilds the screen faithfully from the running app first, so the person iterates on the screen they know rather than a drawing of it, and the change goes on a copy beside it. Never draw existing UI from its components' source and a few tokens. A brief that adds something new to an existing app takes the app's own look from there too.
+This skill is for something new. Where the project's own instructions or skills say how it designs, follow them first. When the brief changes a screen, component or flow that already exists in the code here, even as an exploration, stop and follow the `ponzu-code-to-design` skill: it rebuilds the screen faithfully from the running app first, so the person iterates on the screen they know rather than a drawing of it, and the change goes on a copy beside it. Never draw existing UI from its components' source and a few tokens. A brief that adds something new to an existing app takes the app's own look from there too.
 
 You join the canvas and make it yourself with the canvas tools while the user watches and comments. You have the conversation, the code here and what the user wants.
 

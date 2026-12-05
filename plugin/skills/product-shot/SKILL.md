@@ -7,7 +7,7 @@ description: Make faux product UI on a Ponzu canvas that looks like the real pro
 
 Every Ponzu tool that works on a canvas takes `canvas`: its id (`cnv_…`) or its link.
 
-You join the canvas and make the shot yourself.
+You join the canvas and make the shot yourself. Where the project's own instructions or skills say how its product is shown, follow them first.
 
 1. `join_canvas` and paint first, as the guide it answers with says, then `get_guide` for `product`, `kit` and `act`, once: product is the judgment, kit the parts at real geometry, act the scene language.
 2. Plan before any HTML of the shot, growing that first frame into a "Note: …" beside the work: placement, focal object, action, payoff, what to leave out. Count the real strings (usually 3 to 7).

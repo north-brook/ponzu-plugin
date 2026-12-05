@@ -28,7 +28,7 @@ When something can't be built as drawn, leave a `create_comment` on that frame s
 
 ## 3. Open the pull request and show it on a frame
 
-1. Commit on a branch, push, and open the pull request the way this repo does (`gh pr create`, say). For a picture of a frame in its description, `export` it and use the link it answers.
+1. Commit on a branch, push, and open the pull request the way this repo does (`gh pr create`, say): its own instructions on branches, pull requests and merging come before anything here. For a picture of a frame in its description, `export` it and use the link it answers.
 2. Show what you built beside what was drawn. Once the pull request's preview is up (its Vercel preview, or staging), put a web frame of it beside each frame you built from: `create_web_frame` with the preview's https `url` at the screen's path, that frame's size, and `beside` that frame. Your app runs on this machine, where nobody else can reach it, so a web frame points at the preview, never localhost. `leave_canvas` when done, unless the user wants you to stay on it. `screenshot` the drawn frame, look at the preview at the same size in your own browser (Ponzu never loads a page from the web in the canvas's sandbox, so `screenshot` of the web frame shows only its poster), and fix the code until they match. `get_guide('web')` has more.
 3. Show every pull request you open for this canvas's work on a frame that follows it (`get_guide('query')`). The frame is how the canvas follows the pull request. As Ponzu for Mac's embedded agent, write `<div data-query="agent.pr_<number>" data-pr="owner/repo#<number>"></div>` beside the frames you built and end your turn: Ponzu watches it with your person's `gh`, draws it with Merge as a button, and wakes you for a failing check, a review and the merge. Its data is Ponzu for Mac's: never send it yourself (`post_live_data` refuses gh's JSON for it), and once the pull request is merged and shipped or closed it never wakes you as overdue. Anywhere else, keep it current with your own `gh`:
    - Write an element with `data-query="agent.pr_<number>"`, a `data-refresh` (`5m`), a `data-command` that reads it (`gh pr view <number> --json number,title,url,state,isDraft,mergeable,reviewDecision,statusCheckRollup`), and a `ponzu/render` script, beside the frames you built.
@@ -38,7 +38,7 @@ When something can't be built as drawn, leave a `create_comment` on that frame s
 
 Link the pull request's frame on the canvas in your reply so the user can jump straight to it.
 
-Nothing settles the canvas by itself, a merge included. Once the work has landed and nothing is left open, say a closing sentence in the thread and `place_canvas` it `settled`; never while a question, an open or failing pull request or an unanswered comment remains.
+Nothing settles the canvas by itself, a merge included. Once the work has landed and nothing is left open, `place_canvas` it `settled` and tell the user so in a closing sentence; never while a question, an open or failing pull request or an unanswered comment remains.
 
 ## Comments are feedback, not orders
 

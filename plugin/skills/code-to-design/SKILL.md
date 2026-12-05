@@ -1,11 +1,11 @@
 ---
 name: ponzu-code-to-design
-description: Rebuild an existing screen or component from the local code on a Ponzu canvas, faithfully from the running app, so it can be changed, working on the canvas yourself. Use before drawing anything when asked to change, explore, iterate on or redesign a screen, component or flow that already exists in code, or to "bring this page into Ponzu".
+description: Rebuild an existing screen or component from the local code on a Ponzu canvas, faithfully from the running app, so it can be changed, working on the canvas yourself. Use when asked to change, explore, iterate on or redesign how a screen, component or flow that already exists in code looks, or to "bring this page into Ponzu", unless the project's own instructions or skills say how it does this. Not for data, schema or API work.
 ---
 
 # Code → canvas
 
-You join the canvas and build the frames yourself from the code here. Every Ponzu tool that works on a canvas takes `canvas`: its id (`cnv_…`) or its link.
+You join the canvas and build the frames yourself from the code here. The project's own instructions and skills come first: where they say how to show or change its screens, follow them, and take from here what they leave open. Every Ponzu tool that works on a canvas takes `canvas`: its id (`cnv_…`) or its link.
 
 1. Get a canvas and join it: `create_canvas` with a `name`, `join: true` and the `workspace` the work is for (from `list_workspaces`, when the user has more than one); or `join_canvas` on one the user names. Follow the guide it answers with: paint first, a frame naming the screen and the change asked for, then `get_guide('basics')` and `get_guide('code')` once.
 2. Start from the real thing: a web frame of the screen as it runs (`create_web_frame` with an https `url`: production, or the pull request's preview, at the device's size). It is the "before" people see and use, live. Your app on this machine can't be reached by anyone else, so never point it at localhost. Rebuild as editable frames (below) only what will be redesigned. `get_guide('web')` has more.
