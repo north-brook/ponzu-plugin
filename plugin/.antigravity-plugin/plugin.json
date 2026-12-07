@@ -2,7 +2,7 @@
   "$schema": "https://antigravity.google/schemas/v1/plugin.json",
   "name": "ponzu",
   "displayName": "Ponzu",
-  "version": "2.157.0",
+  "version": "2.158.0",
   "description": "Ponzu's canvases for your own agent: join a canvas, draw on it yourself, and steer with comments. Sign in with your Ponzu account.",
   "logo": "assets/icon.png",
   "suggestedPrompts": [
