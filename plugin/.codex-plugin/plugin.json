@@ -1,12 +1,12 @@
 {
   "name": "ponzu",
-  "version": "2.161.0",
+  "version": "2.162.0",
   "description": "Ponzu's canvases for your own agent: join a canvas, draw on it yourself, and steer with comments. Sign in with your Ponzu account.",
   "author": {
     "name": "Northbrook",
-    "url": "https://ponzu.design"
+    "url": "https://ponzu.com"
   },
-  "homepage": "https://ponzu.design",
+  "homepage": "https://ponzu.com",
   "repository": "https://github.com/north-brook/ponzu-plugin",
   "license": "MIT",
   "keywords": [
@@ -30,8 +30,8 @@
       "Read",
       "Write"
     ],
-    "websiteURL": "https://ponzu.design",
-    "privacyPolicyURL": "https://ponzu.design/privacy",
+    "websiteURL": "https://ponzu.com",
+    "privacyPolicyURL": "https://ponzu.com/privacy",
     "defaultPrompt": [
       "Start a Ponzu canvas for a new onboarding flow and give me three takes",
       "Bring this screen into a Ponzu canvas so we can redesign it",

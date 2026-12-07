@@ -1,13 +1,13 @@
 {
   "name": "ponzu",
   "displayName": "Ponzu",
-  "version": "2.161.0",
+  "version": "2.162.0",
   "description": "Ponzu's canvases for your own agent: join a canvas, draw on it yourself, and steer with comments. Sign in with your Ponzu account.",
   "author": {
     "name": "Northbrook",
-    "url": "https://ponzu.design"
+    "url": "https://ponzu.com"
   },
-  "homepage": "https://ponzu.design",
+  "homepage": "https://ponzu.com",
   "repository": "https://github.com/north-brook/ponzu-plugin",
   "license": "MIT",
   "keywords": [
@@ -19,5 +19,5 @@
     "prototyping"
   ],
   "icon": "./assets/icon.png",
-  "privacyPolicyUrl": "https://ponzu.design/privacy"
+  "privacyPolicyUrl": "https://ponzu.com/privacy"
 }

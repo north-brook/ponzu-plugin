@@ -1,8 +1,8 @@
 # Ponzu for Claude Code, Codex and Antigravity
 
-[Ponzu](https://ponzu.design) keeps canvases in the cloud, each beside a repository. This plugin lets your own agent use them: join a canvas and draw on it while people comment, then build what was settled in your own checkout and link the pull request, so the canvas settles once it merges.
+[Ponzu](https://ponzu.com) keeps canvases in the cloud, each beside a repository. This plugin lets your own agent use them: join a canvas and draw on it while people comment, then build what was settled in your own checkout and link the pull request, so the canvas settles once it merges.
 
-It connects to Ponzu's MCP server at `https://api.ponzu.design/v1/mcp` and adds skills for starting from a brief, exploring variations, bringing a screen in from code, product shots, implementing a canvas and watching comments.
+It connects to Ponzu's MCP server at `https://api.ponzu.com/v1/mcp` and adds skills for starting from a brief, exploring variations, bringing a screen in from code, product shots, implementing a canvas and watching comments.
 
 ```sh
 # Claude Code
