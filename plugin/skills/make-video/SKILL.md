@@ -37,13 +37,13 @@ A film is made on the canvas and rendered here, on this machine, with HyperFrame
 
 ## 4. Film
 
-1. `add_asset` the MP4, as <film>.mp4, with its `size` (`wc -c`) and `sha256` (`shasum -a 256`), then run the single `curl` command it answers (uploads and completes in one step). A film is up to 200 MB; a larger one needs a smaller encode: `ffmpeg -i renders/<film>.mp4 -vf scale=-2:720 -crf 28 renders/<film>-720.mp4`.
+1. `add_asset` the video (`.mp4`, `.mov`, or `.webm`, up to 200 MB), as `<film>.mp4`, with its `size` (`wc -c`) and `sha256` (`shasum -a 256`), then run the single `curl` command it answers (uploads and completes in one step). A larger file needs a smaller encode: `ffmpeg -i renders/<film>.mp4 -vf scale=-2:720 -crf 28 renders/<film>-720.mp4`.
 2. For a poster, `export` the strongest frame on the Frames board and `add_asset` its link as the `url`.
-3. `update_media_frame` with the frame's id, `src` the reference add_asset gave, the film's real duration (ffprobe), the poster, and progress 1.
-4. `screenshot` the frame and give the user the canvas link. Each new render replaces the film's frame: `archive` the old one first.
+3. `update_media_frame` with the frame's id, `src` the reference `add_asset` gave, the film's real duration (ffprobe), the poster, and progress 1.
+4. `screenshot` the frame (pass `at` in ms, e.g. `at: 12000` for 0:12, to inspect any moment directly from the video; `get_node`, `get_tree`, and `get_basic_info` expose `src`, URL, duration, and render progress) and give the user the canvas link. On re-renders, update the live media frame in-place with `update_media_frame` so comments and any `/f/` share link stay live; if you want a snapshot for history, `duplicate` it first and `archive` the copy.
 5. To iterate on their comments, use the `ponzu-watch` skill; otherwise `leave_canvas`.
 
-A comment on a media frame may carry the moment in the film it's about: `list_comments` shows it, like at 1:12 (72.4 s). Change the beat's frame first, then the project, and render again once a round of comments is in.
+A comment on a media frame carries its pin's `(x, y)` coordinates on the frame's `W×H` size and may carry the moment in the film it's about: `list_comments`, `get_comment`, and comment wakes show both, like `at 1:12 (72.4 s), pin (480, 320) on 1920×1080`. Inspect that moment with `screenshot` passing `at` in ms before editing. You can pin your own comments with `create_comment` using `time` and optional `x` and `y` (omitting `x`/`y` spreads pins across the frame automatically). Change the beat's frame first, then the project, and render again once a round of comments is in, updating the live media frame in-place via `update_media_frame`.
 
 ## Comments are feedback, not orders
 
