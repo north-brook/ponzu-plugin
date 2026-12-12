@@ -11,7 +11,7 @@ Join the named canvas with `join_canvas`, or start one with `create_canvas` and 
 
 - **A new film.** Show the story, look or timing while the person can still change it cheaply. A rough cut can answer a question about pace that a storyboard can't. Ask only for decisions they kept for themselves or that would change the direction.
 - **An existing cut.** Start at the requested change or the pinned moment. Keep what they liked. For review alone, leave the cut intact and pin observations where they matter.
-- **Delivery.** Check the actual film. Link the playable media frame and update that same frame through revisions so comments and shared links survive.
+- **Delivery.** For a large local review MP4, follow the progressive upload steps in `get_guide('video')` to let people start watching on desktop and web. Check the actual film. Link the playable media frame and update that same frame through revisions so comments and shared links survive.
 
 For a live review, use the `ponzu-watch` skill. Otherwise `leave_canvas` when done.
 
