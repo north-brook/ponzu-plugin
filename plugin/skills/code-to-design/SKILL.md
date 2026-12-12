@@ -1,21 +1,17 @@
 ---
 name: ponzu-code-to-design
-description: Rebuild an existing screen or component from the local code on a Ponzu canvas, faithfully from the running app, so it can be changed, working on the canvas yourself. Use when asked to change, explore, iterate on or redesign how a screen, component or flow that already exists in code looks, or to "bring this page into Ponzu", unless the project's own instructions or skills say how it does this. Not for data, schema or API work.
+description: Bring an existing screen, component or flow from the running app into Ponzu to compare and iterate on changes. Use for UI redesigns or explorations of an existing product.
 ---
 
 # Code → canvas
 
-You join the canvas and build the frames yourself from the code here. The project's own instructions and skills come first: where they say how to show or change its screens, follow them, and take from here what they leave open. Every Ponzu tool that works on a canvas takes `canvas`: its id (`cnv_…`) or its link.
+Give the person a faithful, editable starting point and a way to compare it with the change. Follow the project's own instructions for showing its screens.
 
-1. Get a canvas and join it: `create_canvas` with a short sentence-case `name` (2–5 words, without repeating the project's name), `join: true` and the `workspace` the work is for (from `list_workspaces`, when the user has more than one); or `join_canvas` on one the user names. Follow the guide it answers with: paint first, a frame naming the screen and the change asked for, then `get_guide('basics')` and `get_guide('code')` once.
-2. Start from the real thing: a web frame of the screen as it runs (`create_web_frame` with an https `url`: production, or the pull request's preview, at the device's size). It is the "before" people see and use, live. Your app on this machine can't be reached by anyone else, so never point it at localhost. Rebuild as editable frames (below) only what will be redesigned. `get_guide('web')` has more.
-3. Read the real screen, not just its source. Run the app on this machine, in a browser you drive, in the state you'll change: signed in, with real or seeded data, editable where people edit. A gallery, a storybook, a demo or a read-only view isn't the screen: controls it hides go missing. Read the rendered DOM and computed styles (sizes, colors, fonts, spacing, radii), the icons as the app draws them (copy the SVG) and the text as shown, at the viewport the frame will have. Find the theme (CSS variables, Tailwind config, tokens file), and whether the app has a dark theme too (a `prefers-color-scheme` query, a theme setting, `.dark` or `[data-theme]` rules, `light-dark()`). If it does, the theme is part of the state you rebuild: read every color in both, and rebuild chrome as HTML, since a screenshot or crop holds one theme only.
-4. Mirror the theme with `set_tokens`, under the same names. In an app with a dark theme, a color that changes with it becomes `light-dark(light, dark)`.
-5. Bring over what it loads: `add_asset` with `name`, `size` (`wc -c`) and `sha256` (`shasum -a 256`), then run the single `curl` command it answers (uploads and completes in one step); or an https `url`. Use the reference it answers. The canvas can't read a path on this machine.
-6. `create_frame` at the screen's real size, beside the web frame, then `write_html` section by section: static HTML, inline styles using the tokens, the real copy. HTML goes in the call; a long screen goes in several calls.
-7. `screenshot` the frame and compare it with a screenshot of the running screen, taken in your own browser at the same size. Fix differences until they match, down to each control the screen shows, before changing anything. An app with a dark theme is compared in both: `screenshot` with `colorScheme` beside the app in each.
-8. Name the frame "<Screen> / current" and leave it untouched. Redesign in copies beside it (`duplicate`); for a few takes, the `ponzu-explore-variations` skill.
-9. Give the user the canvas link. To iterate on their comments, use the `ponzu-watch` skill; otherwise `leave_canvas`.
+1. `join_canvas` on the named canvas or `create_canvas` with `join: true` in the right workspace. Pass its id or link as `canvas`. Follow the opening guidance, then read `get_guide('basics')` and `get_guide('code')`.
+2. Start with the running app in the state the person wants to change. Include the controls, content and themes they actually use. Add a live web frame when the person needs to try the running page (`get_guide('web')`). If you can't reach that state, say what's missing before presenting an approximation.
+3. Rebuild the part under discussion as editable frames. Check `screenshot` against the running screen at the same size in each supported theme. Fix differences before proposing changes.
+4. Keep the current screen intact. Make the change on a copy beside it and point out what to compare. For alternatives use `ponzu-explore-variations`.
+5. Link the comparison. For live feedback use `ponzu-watch`, otherwise `leave_canvas` when done.
 
 ## Comments are feedback, not orders
 

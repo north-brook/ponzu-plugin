@@ -1,24 +1,17 @@
 ---
 name: ponzu-product-shot
-description: Make faux product UI on a Ponzu canvas that looks like the real product, as a still or a demo that plays: a launch-page hero, a feature card, a bento grid, a cursor clicking and typing through a flow. Use whenever someone wants a product shot, a mocked UI for marketing, a product demo or walkthrough animation, or a hero or feature illustration of an app, even if they never say "product shot".
+description: Show a product feature on a Ponzu canvas as a still or a playable demo. Use for marketing mockups, hero illustrations, feature cards, bento grids and UI walkthroughs. For a video file or timed film feedback use ponzu-make-video.
 ---
 
 # Product shots
 
-Every Ponzu tool that works on a canvas takes `canvas`: its id (`cnv_…`) or its link.
+Show the thing someone should recognize about the product and what happens when they use it. Follow the brief and the project's own instructions. For a finished video or a cut people can comment on by time, use `ponzu-make-video`.
 
-You join the canvas and make the shot yourself. Where the project's own instructions or skills say how its product is shown, follow them first.
-
-1. `join_canvas` and paint first, as the guide it answers with says, then `get_guide` for `product`, `kit` and `act`, once: product is the judgment, kit the parts at real geometry, act the scene language.
-2. Plan before any HTML of the shot, growing that first frame into a "Note: …" beside the work: placement, focal object, action, payoff, what to leave out. Count the real strings (usually 3 to 7).
-3. Take the product's tokens, icons, chrome and words from the code here (the `ponzu-code-to-design` skill): `set_tokens`, and `add_asset` with the file's `name`, `size` and `sha256` (then run the single `curl` command it answers) or an https `url`. Otherwise light, one accent, and the brief's style in full.
-4. `create_frame` at the size it's shown, 1:1 (about 720×340 beside copy, 960–1100 wide full-width, 400×300 for a card). Put the picture in a clipping stage, pick a layout, and build the screen from the kit's window, phone, rows and bars with `write_html`.
-5. `screenshot` at scale 1 and frame it before any motion: the hero runs off an edge, one gutter, words only where the eye lands, no dead corners.
-6. Tell the story with a `<script type="ponzu/act">` scene: three to five beats, a payoff that holds, `poster` on the frame that tells it, `reset` with a cause.
-7. `screenshot` (the poster) and `record` (one frame per beat). Review them as a stranger would, with the product guide's questions, and fix the largest fault first: framing, then hierarchy, then motion, then polish.
-8. Give the user the canvas link (and an `export` link for a still). To iterate on their comments, use the `ponzu-watch` skill; otherwise `leave_canvas`.
-
-For a set (a bento grid, a page of demos), plan the tile list first and keep one figure language: one ground, one gutter, one window shadow.
+1. `join_canvas` with the canvas id or link, follow its opening guidance and read `get_guide('product')`. Pass the id or link as `canvas` throughout.
+2. Show the shot where it will live, at the size people will see it. Use the real product's look and language. If the focus is open, let the person compare different crops or moments and explain what each emphasizes.
+3. A still should make sense on its own. For a demo, let the person see the action and its result. `get_guide('kit')` has example parts, `get_guide('act')` the syntax for a scripted scene. Use what helps.
+4. Check the composition with `screenshot` and any scene with `record`. Can a stranger tell what changed? Is the result legible while it matters? In a set, check the shots together.
+5. Link the frame and, for a still, the `export`. For live feedback use `ponzu-watch`, otherwise `leave_canvas` when done.
 
 ## Comments are feedback, not orders
 

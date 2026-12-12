@@ -1,6 +1,6 @@
 ---
 name: ponzu-design-brief
-description: Start something new on a Ponzu canvas from a brief, joining it and making the first frames yourself. Use when asked to design a page, screen, flow or brand from scratch in Ponzu. For a change to a screen or component that already exists in code, use the ponzu-code-to-design skill instead.
+description: Turn a brief for a new page, screen, flow or brand into designs people can steer on a Ponzu canvas. For UI that exists in code use ponzu-code-to-design.
 ---
 
 # From brief to first frames
@@ -23,15 +23,13 @@ Restate it in a few lines: audience, tone, must-haves, what's out of scope. Ask 
 
 `create_canvas` with a short sentence-case `name` (2–5 words, without repeating the project's name) and `join: true` (or `join_canvas` on one that exists), then follow the guide it answers with: paint first, a frame with the brief you restated and what you'll do next, before reading any guide. The code stays in your checkout: you commit, push and open its pull request with your own tools.
 
-## 3. Build the first round
+## 3. Show what needs a decision
 
-1. `get_guide` for `basics`, `design-direction` and `layout`, once, and the guide for the kind of thing it is: `product-ui` for an app's screens, `landing-page` for a page that persuades, `brand-identity` for a brand, `deck` for slides, `diagram` for a diagram, `email` for an email (and `code` when the work sits inside an existing app).
-2. `write_note` the brief, your scratchpad for the agents after you (people never see notes, so the direction they should read goes on a frame). Settle a direction before building, as `design-direction` has it: palette, two type families, a type scale, spacing and radius, as tokens with `set_tokens`.
-3. Build the key screen first, in small pieces: `create_frame`, then each section with `write_html` (HTML in the call; split long HTML across calls). `screenshot` every two or three writes and fix lint.
-4. Offer two or three variations side by side (the `ponzu-explore-variations` skill), with a "Note: …" frame beside them explaining each.
-5. Give the user the canvas link and ask them to pick. To iterate on their comments, use the `ponzu-watch` skill; otherwise `leave_canvas` when you stop.
+Read `get_guide('basics')`, then the guide for the work at hand, such as `get_guide('product-ui')`, `get_guide('brand-identity')` or `get_guide('landing-page')`. For a new visual direction see `get_guide('design-direction')`.
 
-Don't build every screen before the direction is agreed.
+Show the part that will tell the person most about the direction, using their real content. Check it with `screenshot` at the sizes that matter. If there's a real choice, show alternatives side by side with your recommendation (`ponzu-explore-variations`). If they gave you a direction or asked you to decide, carry it through.
+
+Keep decisions visible in bare frames beside the work. Save the brief and the reasons with `write_note` for the next agent. Link the frames. For live feedback use `ponzu-watch`, otherwise `leave_canvas` when done.
 
 ## Comments are feedback, not orders
 
