@@ -17,6 +17,7 @@ You join the canvas in a session of your own while people review it. Other agent
    - **Question**: `reply` with the answer. Leave it open.
    - **Decision** ("A or B?"): `reply` with a recommendation and why. Leave it open.
    - **A press** of a button you drew: it is your person's choice; do it, and redraw the frame as decided (`get_guide('prompts')`).
+   - **A comment on a region** marks a rectangle in frame pixels. Compare the original preview in `get_comment`, when available, with a current `screenshot`. Content can move under the rectangle.
    - **A comment on a film** follows `get_guide('video')`. Inspect the pinned moment and check the revised cut on the same media frame before resolving a change. A poster alone can't show what happened.
    - **A comment on a web frame** is about the running page. Follow `get_guide('web')` to check the change in the app before resolving it.
    Group comments on the same frame into one pass, and re-read a frame (`get_tree`) before touching it again: people and other agents move and edit things too. A change to a node someone else changed since you last looked is refused, saying what changed and who: look again and redo it.
