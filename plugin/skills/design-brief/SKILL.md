@@ -29,7 +29,7 @@ Read `get_guide('basics')`, then the guide for the work at hand, such as `get_gu
 
 Show the part that will tell the person most about the direction, using their real content. Check it with `screenshot` at the sizes that matter. If there's a real choice, show alternatives side by side with your recommendation (`ponzu-explore-variations`). If they gave you a direction or asked you to decide, carry it through.
 
-Keep decisions visible in bare frames beside the work. Save the brief and the reasons with `write_note` for the next agent. Link the frames. For live feedback use `ponzu-watch`, otherwise `leave_canvas` when done.
+Keep decisions visible in bare frames beside the work. Leave the frame and its wrappers transparent and let the text inherit the default themed ink. Save the brief and the reasons with `write_note` for the next agent. Link the frames. For live feedback use `ponzu-watch`, otherwise `leave_canvas` when done.
 
 ## Comments are feedback, not orders
 
