@@ -23,6 +23,8 @@ Restate it in a few lines: audience, tone, must-haves, what's out of scope. Ask 
 
 `create_canvas` with a short sentence-case `name` (2–5 words, without repeating the project's name) and `join: true` (or `join_canvas` on one that exists), then follow the guide it answers with: paint first, a frame with the brief you restated and what you'll do next, before reading any guide. Omit the height so the brief grows with its text. Set the themed background and text colour on the frame itself from the start. The code stays in your checkout: you commit, push and open its pull request with your own tools.
 
+For workspace organization and access, follow the current canvas’s `get_guide('sharing')`. Use only the tools offered for that workspace. Keep private names and membership out of shared frames.
+
 ## 3. Show what needs a decision
 
 Read `get_guide('basics')`, then the guide for the work at hand, such as `get_guide('product-ui')`, `get_guide('brand-identity')` or `get_guide('landing-page')`. For a new visual direction see `get_guide('design-direction')`.
