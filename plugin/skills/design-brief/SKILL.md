@@ -13,17 +13,17 @@ This skill is for something new. Where the project's own instructions or skills 
 
 You join the canvas and make it yourself with the canvas tools while the user watches and comments. You have the conversation, the code here and what the user wants.
 
-## 1. Write the brief
+## 1. Understand the brief
 
-Restate it in a few lines: audience, tone, must-haves, what's out of scope. Ask the user only about what would change the direction.
+Consider the audience, tone, must-haves and what's out of scope. Ask the user only about what would change the direction.
 
 ## 2. Make the canvas
 
 `list_workspaces` for the person's workspaces. Pass `workspace` (one `list_workspaces` shows) whenever the user has more than one: the one the work is for, or ask them which. `create_canvas` refuses a canvas without it then, and its answer always names the workspace it used.
 
-`create_canvas` with a short sentence-case `name` (2–5 words, without repeating the project's name) and `join: true` (or `join_canvas` on one that exists), then follow the guide it answers with: paint first, a frame with the brief you restated and what you'll do next, before reading any guide. Omit the height so the brief grows with its text. Set the themed background and text colour on the frame itself from the start. The code stays in your checkout: you commit, push and open its pull request with your own tools.
+`create_canvas` with a short sentence-case `name` (2–5 words, without repeating the project's name) and `join: true` (or `join_canvas` on one that exists), then follow the guide it answers with. The code stays in your checkout: you commit, push and open its pull request with your own tools.
 
-For workspace organization and access, follow the current canvas’s `get_guide('sharing')`. Use only the tools offered for that workspace. Keep private names and membership out of shared frames.
+For workspace organization and access, follow the current canvas’s `get_guide('sharing')`. Use only the tools offered for that workspace. Where folders are enabled, new top-level folders let current and future workspace members view the work. Subfolders inherit by default. Check the audience before filing, and set `workspaceAccess:null` and `members:[]` when creating a private folder. Keep private names and membership out of shared frames.
 
 ## 3. Show what needs a decision
 
