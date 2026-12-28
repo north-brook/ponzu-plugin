@@ -23,7 +23,7 @@ Consider the audience, tone, must-haves and what's out of scope. Ask the user on
 
 `create_canvas` with a short sentence-case `name` (2–5 words, without repeating the project's name) and `join: true` (or `join_canvas` on one that exists), then follow the guide it answers with. The code stays in your checkout: you commit, push and open its pull request with your own tools.
 
-For workspace organization and access, follow the current canvas’s `get_guide('sharing')`. Use only the tools offered for that workspace. Where folders are enabled, new top-level folders let current and future workspace members view the work. Subfolders inherit by default. Check the audience before filing, and set `workspaceAccess:null` and `members:[]` when creating a private folder. Keep private names and membership out of shared frames.
+For workspace organization and access, follow the current canvas’s `get_guide('sharing')`. New top-level folders let current and future workspace members view the work. Subfolders inherit by default. Check the audience before filing, and set `workspaceAccess:null` and `members:[]` when creating a private folder. Keep private names and membership out of shared frames.
 
 ## 3. Show what needs a decision
 
