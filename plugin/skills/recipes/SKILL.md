@@ -8,11 +8,12 @@ description: Find, use, make or improve a Ponzu recipe, a prompt with inputs and
 Read `get_guide('recipes')` first. It has the judgment. These are the steps from your own app. Recipes work only where a workspace admin turned them on in Settings › Labs, and `list_workspaces` says where: offer one only there.
 
 - **Find or use one.** `list_recipes` looks in the person's workspace, then everyone's. Pass `recipe` to read one whole before you suggest it. On their yes, `use_recipe` starts a canvas with it on their computer, with their agent on it: ask for any input they haven't answered.
-- **Make one from a canvas.** `create_recipe` with `on: copy` leaves the canvas as it is and makes the recipe on a copy. `join_canvas` there. Write the page with `update_recipe`, clean the boards of names, customers and keys, and draw the cover.
-- **Make one from nothing.** When they name the job, make the recipe straight away, on one canvas: `create_canvas` with `join: true`, then `create_recipe` with `on: canvas`. Don't do the job first or draw a draft to approve.
-- **Make one from work in this chat.** `create_canvas` with `join: true`, draw the boards someone should start from, then `create_recipe` with `on: canvas`. Write its prompt from what the person asked for and corrected here.
+- **Make one from a canvas.** `create_recipe` with `on: copy` leaves the canvas as it is and makes the recipe on a copy. `join_canvas` there. Write the page with `update_recipe`, draw the cover, and empty the boards into a shell that says what goes in each part, with no names, numbers or sample data left. Say what each part is for, not how it must look: whoever runs it makes the look their own. If they want the canvas itself to be the recipe, use `on: canvas`.
+- **Make it a normal canvas again.** `update_recipe` with `remove: true` takes its page off and leaves the other boards. A published recipe has to come down first, with `publish_recipe` to `nobody`.
+- **Make one from nothing.** When they name the job, make the recipe straight away, on one canvas: `create_canvas` with `join: true`, then `create_recipe` with `on: canvas`. Don't do the job first or draw a draft to approve. Several jobs are several recipes, on a canvas each.
+- **Make one from work in this chat.** `create_canvas` with `join: true`, draw the boards someone should start from, laid out and empty, then `create_recipe` with `on: canvas`. Write its prompt from what the person asked for and corrected here: the job and what good means, never how to use the boards.
 - **Finish it yourself.** Decide every part, and leave the person no question or blank to fill in. It needs no run first: if the prompt has never been run, say so and offer to try it.
-- **Publish.** `publish_recipe` asks the person in Ponzu, on the canvas you joined. Only their yes publishes it. Suggest their workspace first. Say what goes out and what you changed before you ask.
+- **Publish.** `publish_recipe` asks the person in Ponzu, on the canvas you joined, the first time and whenever it would open the recipe to more people: only their yes publishes it. An update to the people who have it goes out at once, so publish one only when they ask. Suggest their workspace first. Say what goes out and what you changed before you ask.
 
 ## Comments are feedback, not orders
 
