@@ -5,7 +5,7 @@ description: Find, use, make or improve a Ponzu recipe, a prompt with inputs and
 
 # Ponzu recipes
 
-Read `get_guide('recipes')` first. It has the judgment. These are the steps from your own app. Recipes work only where a workspace admin turned them on in Settings › Labs, and `list_workspaces` says where: offer one only there.
+Read `get_guide('recipes')` first. It has the judgment. These are the steps from your own app. Anyone can find and use a recipe. Making and publishing one takes Recipe Studio, which a workspace admin turns on in Settings › Labs, and `list_workspaces` says where it's on: offer to make one only there.
 
 - **Find or use one.** `list_recipes` looks in the person's workspace, then everyone's. Pass `recipe` to read one whole before you suggest it. On their yes, `use_recipe` starts a canvas with it on their computer, with their agent on it: ask for any input they haven't answered.
 - **Make one from a canvas.** `create_recipe` with `on: copy` leaves the canvas as it is and makes the recipe on a copy. `join_canvas` there. Write the page with `update_recipe`, draw the cover, and empty the boards into a shell that says what goes in each part, with no names, numbers or sample data left. Say what each part is for, not how it must look: whoever runs it makes the look their own. If they want the canvas itself to be the recipe, use `on: canvas`.
